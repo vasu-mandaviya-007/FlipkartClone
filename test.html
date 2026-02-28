@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider</title>
+    <style>
+        #slider {
+            width: 300px; /* Adjust as needed */
+            overflow: hidden;
+        }
+
+        #imageContainer {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .image {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="slider">
+        <div id="imageContainer">
+            <!-- Place your images here -->
+            <img class="image" src="images/slide1.webp" alt="Image 1">
+            <img class="image" src="images/slide2.webp" alt="Image 2">
+            <img class="image" src="images/slide3.webp" alt="Image 3">
+            <!-- Add more images as needed -->
+        </div>
+    </div>
+
+    <button id="prevButton">Previous</button>
+    <button id="nextButton">Next</button>
+
+    <script>
+        const imageContainer = document.getElementById('imageContainer');
+        const prevButton = document.getElementById('prevButton');
+        const nextButton = document.getElementById('nextButton');
+
+        let currentIndex = 0;
+
+        function showImage(index) {
+            const transformValue = -index * 100 + '%';
+            imageContainer.style.transform = 'translateX(' + transformValue + ')';
+        }
+
+        prevButton.addEventListener('click', function() {
+            currentIndex = (currentIndex - 1 + imageContainer.children.length) % imageContainer.children.length;
+            showImage(currentIndex);
+        });
+
+        nextButton.addEventListener('click', function() {
+            currentIndex = (currentIndex + 1) % imageContainer.children.length;
+            showImage(currentIndex);
+        });
+    </script>
+</body>
+</html>

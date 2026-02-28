@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman';
+    user-select: none;
+    box-sizing: border-box;
+}
+
+body {
+    background: #dddddda8;
+}
+
+.section-1::-webkit-scrollbar {
+    display: none;
+}
+.forscroll::-webkit-scrollbar {
+    display: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.product-sec::-webkit-scrollbar {
+    width: 0;
+}
+.discount-slider{
+    width: 100%;
+    padding: 1rem;
+    padding-bottom: 0;
+}
+.mySwiper .swiper-wrapper{
+    
+    box-sizing: border-box;
+}
+.mySwiper .swiper-wrapper img{
+    /* padding: 1rem; */
+    width: 100%;
+    box-sizing: border-box;
+}
+/************************************************* header css start ***************************************************/
+
+
+/************************************************* header css over ***************************************************/
+
+
+
+/**************************************************** main ********************************************************/
+
+
+#main2 {
+    margin: .5rem 1rem 1rem 1rem;
+}
+.main1{
+    padding: 1rem 1rem 0 1rem;
+}
+
+.section-1 {
+    background: #fff; 
+    display: flex;
+    flex-wrap: nowrap;
+    gap: .5rem;
+    padding: 1rem 3rem;
+    text-align: center;
+}
+
+.section-1 img {
+    width: 70px;
+    height: 70px;
+}
+.section-1 .box i{
+    transition: all .5s;
+    /* transform: translate(5px,3px); */
+}
+.section-1 .box:hover i{
+    transform: rotate(180deg);
+}
+
+.section-1 h3 {
+    font-size: 15px;
+    margin-right: .1rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+/************************************************* section 2 start ********************************************************/
+
+.section-2 {
+    background: #fff;
+    margin-top: 1rem;
+    padding: 0rem 1rem 1rem 1rem;
+}
+
+.section-2 .heading {
+    font-size: 1rem;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: nowrap; */
+    padding: 0%;
+    width: 100%;
+    height: 80px;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-2 .heading h1{
+    
+    font-size: 1.5rem;
+}
+
+.section-2 .product-slider2{
+    padding: 0rem;
+    display: flex;
+    overflow: hidden;
+    /* flex-direction: column; */
+}
+.section-2 .product-slider2:first-child{
+    margin-bottom: 2rem;
+}
+.section-2 .product-slider2 .box{
+    background: #fff;
+    box-sizing: border-box;
+    border-radius: .2rem;
+    text-align: center;
+    padding-bottom: 1rem;
+    height: 15rem;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    /* outline-offset: -1rem;
+    outline: .1rem solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.3);*/
+}
+#tolast1,#tolast2,#tolast3{
+    transition: all 1s ease-in-out;
+}
+
+.section-2 .product-slider2 .box .image{
+    padding: 1.3rem .5rem;
+    height: 10.5rem;
+    margin-bottom: 1rem;
+    /* border: 1px solid black; */
+}
+
+.section-2 .product-slider2 .box img{
+    height: 100%;
+    width: 100%;
+    /* border: 1px solid black; */
+}
+.section-2 .product-slider2 .box:hover img{
+    transform: scale(1.08);
+}
+.section-2 .product-slider2 .box p{
+    font-size: .95rem;
+    color: black;
+}
+.section-2 .product-slider2 .box h4{
+    font-size: 1rem;
+    color: black;
+    padding: .5rem;
+}
+
+
+
+/************************************************* section 2 over ********************************************************/
+
+
+
+
+/**************************************************** main ********************************************************/
+
+/* extra */
+
+.scroll-top {
+    position: fixed;
+    text-decoration: none;
+    bottom: 2.5rem;
+    right: 2rem;
+    z-index: 1000;
+    font-size: 3.5rem;
+    background: rgba(0, 255, 0, 0.1);
+    color: green;
+    padding: .3rem .5rem;
+    border-radius: 50%;
+    border: .2rem solid rgba(0, 0, 0, 0.6);
+}
+
+
+#btn {
+    display: flexbox;
+    width: 5rem;
+    text-align: center;
+    padding: .5rem 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 1rem;
+    color: #fff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#btn:hover {
+    background: #333;
+}
+
+.demobtn1{
+    left: 16px;
+    transform: translateY(90%);
+    border-radius: 0 .3rem .3rem 0;  
+}
+.demobtn2{
+    right: 16px;  
+    transform: translateY(-180%);
+    border-radius: .3rem 0 0 .3rem;  
+}
+.demobtn1,.demobtn2{
+    border: none;
+    box-shadow: 0rem .5rem 1rem rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+    padding: 2.2rem .9rem;
+    text-decoration: none;
+    position: absolute;
+    background: #ffff;
+    color: rgba(0, 0, 0, 0.5);
+    z-index: 11;
+}
+.kbc{
+    border: 10px solid #000;
+}
+#leftbtn1,#leftbtn2,#leftbtn3{
+    display: none;
+}

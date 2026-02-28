@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Page</title>
+  <style>
+    /* Initially hide all sections */
+    .section {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <section id="section1" class="section">
+    <!-- Content for section 1 -->
+    <h2>Section 1</h2>
+    <p>This is the content of section 1.</p>
+  </section>
+
+  <section id="section2" class="section">
+    <!-- Content for section 2 -->
+    <h2>Section 2</h2>
+    <p>This is the content of section 2.</p>
+  </section>
+
+  <script>
+    // Function to show the specified section based on the URL parameter
+    function showSectionBasedOnUrl() {
+      // Get the section number from the URL parameter
+      const urlParams = new URLSearchParams(window.location.search);
+      const sectionNumber = parseInt(urlParams.get('section')) || 1;
+
+      // Hide all sections
+      document.querySelectorAll('.section').forEach(section => {
+        section.style.display = 'none';
+      });
+
+      // Show the specified section
+      document.getElementById('section' + section1).style.display = 'block';
+    }
+
+    // Call the function to show the section based on the URL when the page loads
+    showSectionBasedOnUrl();
+  </script>
+
+</body>
+</html>

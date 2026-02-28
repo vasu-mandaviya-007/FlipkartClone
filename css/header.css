@@ -1,0 +1,92 @@
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: .01rem;
+    transition: none;
+    z-index: 1111;
+    padding: 1rem 3% 1rem 6%;
+    background-color: #fff;
+}
+
+.search-bar-container {
+    display: flex;
+    align-items: center;
+    width: 35rem;
+    padding: .5rem;
+    background: rgba(103, 103, 220, 0.1);
+    border-radius: .5rem;
+}
+
+.search-bar-container #search-bar {
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    text-transform: none;
+    color: #000;
+    font-size: 1.2rem;
+}
+
+.search-bar-container #search-bar::placeholder {
+    text-transform: capitalize;
+    color: #000000a4;
+}
+
+.search-bar-container label {
+    color: #000000a4;
+    cursor: pointer;
+    font-size: 1.5rem;
+    padding: 0 .5rem;
+}
+
+.search-bar-container label:hover {
+    color: black;
+}
+
+header #logo {
+    width: 150px;
+    height: 40px;
+    background: #fff;
+}
+
+.login-bar-container {
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding: .3rem .4rem;
+    transition: all .2s ease-in-out;
+}
+
+.login-bar-container:hover {
+    border: 1px solid black;
+    background: rgb(88, 88, 227);
+    color: #fff;
+}
+
+#login-icon {
+    font-size: 1.8rem;
+    margin-right: .3rem;
+}
+
+.login-bar-container h3,
+.cart-bar h3,
+.icon-3 h3 {
+    font-weight: 100;
+}
+
+.cart-bar,
+.icon-3 {
+    display: flex;
+    align-items: center;
+}
+
+.cart-bar #cart,
+#seller {
+    font-size: 1.8rem;
+    margin-right: .3rem;
+}
+

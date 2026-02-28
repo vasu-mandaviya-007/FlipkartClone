@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script> -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" /> -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    
+    <form action="" class="search-bar-container">
+      <label for="search-bar" class="fas fa-search"></label>
+      <input type="search" name="" id="search-bar" placeholder="search for product,brands and more">
+    </form>
+    <div class="login-bar-container">
+      <ion-icon name="person-circle-outline" id="login-icon"></ion-icon>
+      <h3>Login</h3>
+    </div>
+    <div class="cart-bar">
+      <ion-icon name="cart-outline" id="cart"></ion-icon>
+      <h3>Cart</h3>
+    </div>
+    <div class="icon-3">
+      <ion-icon name="cart-outline" id="seller"></ion-icon>
+      <h3>Become a Seller</h3>
+    </div>
+    <div class="icon-3">
+      <ion-icon name="ellipsis-vertical-outline"></ion-icon>
+    </div>
+  </header>
+  <section class="section-2">
+
+    <div class="heading">
+      <h1>Best of Electronics</h1>
+      <a href="best of ele.html" class="btn fas fa-arrow-alt-circle-right" id="secondbtn"></a>
+    </div>
+    <div class="swiper product-slider2">
+
+      <div class="swiper-wrapper">
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#" id="link"><img src="images/E1.jpg" alt=""></a>
+          </div>
+          <div class="content">
+            <p>USB Gadgets</p>
+            <h4>From &#8377;179</h4>
+          </div>
+        </div>
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#"><img src="images/e2.jpg" alt=""></a>
+          </div>
+          <p>Printers</p>
+          <h4>From &#8377;3999</h4>
+        </div>
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#"><img src="images/e3.jpg" alt=""></a>
+          </div>
+          <p>Monitors</p>
+          <h4>From &#8377;7950</h4>
+        </div>
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#"><img src="images/e4.jpg" alt=""></a>
+          </div>
+          <p>Pendrives</p>
+          <h4>From &#8377;290</h4>
+        </div>
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#"><img src="images/e5.jpg" alt=""></a>
+          </div>
+          <p>Wireless Mouse&Keybord</p>
+          <h4>From &#8377;179</h4>
+        </div>
+        <div class="box swiper-slide">
+          <div class="image">
+            <a href="#"><img src="images/e6.jpg" alt=""></a>
+          </div>
+          <p>Projector</p>
+          <h4>From &#8377;6990</h4>
+        </div>
+
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+  </section>
+
+
+
+
+
+
+  <script>
+
+    document.addEventListener('DOMContentLoaded', function () {
+      var imageSection = document.getElementById('mainsection');
+      var images = imageSection.getElementsByTagName('div');
+      var totalimageselements = document.getElementById('totalimages');
+
+      totalimageselements.textContent = 'Total images :' + images.length;
+    })
+
+  </script>
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+
+  <!-- <script src="index.js"></script> -->
+
+</body>
+
+</html>

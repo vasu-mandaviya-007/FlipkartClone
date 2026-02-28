@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipcart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+
+
+    <!--======================================================== Header start ===============================================================-->
+
+
+    <header>
+        <img src="images/logo2.jpg" alt="" id="logo">
+        <form action="" class="search-bar-container">
+            <label for="search-bar" class="fas fa-search"></label>
+            <input type="search" name="" id="search-bar" placeholder="search for product,brands and more">
+        </form>
+        <div class="login-bar-container">
+            <ion-icon name="person-circle-outline" id="login-icon"></ion-icon>
+            <h3>Login</h3>
+        </div>
+        <div class="cart-bar">
+            <ion-icon name="cart-outline" id="cart"></ion-icon>
+            <h3>Cart</h3>
+        </div>
+        <div class="icon-3">
+            <ion-icon name="cart-outline" id="seller"></ion-icon>
+            <h3>Become a Seller</h3>
+        </div>
+        <div class="icon-3">
+            <ion-icon name="ellipsis-vertical-outline"></ion-icon>
+        </div>
+    </header>
+
+
+    <!--======================================================== Header start ===============================================================-->
+
+
+
+
+
+    <!--======================================================== main start ===============================================================-->
+
+
+    <main class="main1">
+        <section class="section-1" id="section-1">
+
+            <div class="swiper product-slider">
+
+                <div class="swiper-wrapper">
+
+                    <div class="box swiper-slide">
+                        <img src="images/1.webp" alt="" class="myImage">
+                        <h3>Grocery</h3><i class='fas fa-angle-down'></i>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/2.webp" alt="" class="myImage">
+                        <h3>Mobiles<i class='fas fa-angle-down'></i></h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/3.webp" alt="" class="myImage">
+                        <h3>Fashion</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/4.webp" alt="" id="myImage">
+                        <h3>Electronics</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/5.webp" alt="" id="myImage">
+                        <h3>Home&Furniture</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/6.webp" alt="" id="myImage">
+                        <h3>Appliances</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/7.webp" alt="" id="myImage">
+                        <h3>Travel</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/8.webp" alt="" id="myImage">
+                        <h3>Beauty,Toys&More</h3>
+                    </div>
+                    <div class="box swiper-slide">
+                        <img src="images/9.webp" alt="" id="myImage">
+                        <h3>Two Wheelers</h3>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="discount-slider">
+        <button onclick="buttonsection()" class="swiper-slide-next fa-solid fa-angle-left" id="left-slide-btn"></button>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="images/slide1.webp"></div>
+                <div class="swiper-slide"><img src="images/slide2.webp"></div>
+                <div class="swiper-slide"><img src="images/slide3.webp"></div>
+                <div class="swiper-slide"><img src="images/slide4.webp"></div>
+                <div class="swiper-slide"><img src="images/slide5.webp"></div>
+                <div class="swiper-slide"><img src="images/slide1.webp"></div>
+                <div class="swiper-slide"><img src="images/slide2.webp"></div>
+                <div class="swiper-slide"><img src="images/slide3.webp"></div>
+                <div class="swiper-slide"><img src="images/slide4.webp"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <button class="swiper-slide-prev fa-solid fa-angle-right"></button>
+
+    </div>
+
+
+    <main id="main2">
+
+
+        <!--================================================= First section start =================================================-->
+
+
+
+        <!--================================================= First section over =================================================-->
+
+
+        <!--================================================= Best Of Electronics section start =================================================-->
+
+        <section class="section-2">
+
+            <div class="heading">
+                <h1>Best of Electronics</h1>
+                <button data-section="section1" class="navigate-btn fas fa-arrow-alt-circle-right" id="btn"></button>
+            </div>
+            <div class="buttoncontainer1">
+                <button  id="leftbtn1" class="demobtn1 fa-solid fa-angle-left"></button>
+            </div>
+            <div class=" product-slider2">
+                <div class="swiper-wrapper" id="tolast1">
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#" id="link"><img src="images/E1.jpg" alt=""></a>
+                        </div>
+                        <div class="content">
+                            <p>USB Gadgets</p>
+                            <h4>From &#8377;179</h4>
+                        </div>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e2.jpg" alt=""></a>
+                        </div>
+                        <p>Printers</p>
+                        <h4>From &#8377;3999</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e3.jpg" alt=""></a>
+                        </div>
+                        <p>Monitors</p>
+                        <h4>From &#8377;7950</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e4.jpg" alt=""></a>
+                        </div>
+                        <p>Pendrives</p>
+                        <h4>From &#8377;290</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e5.jpg" alt=""></a>
+                        </div>
+                        <p>Wireless Mouse&Keybord</p>
+                        <h4>From &#8377;179</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+
+                </div>
+            </div>
+            <div class="buttoncontainer2">
+                <button  id="rightbtn1" class="demobtn2 fa-solid fa-angle-right"></button>
+            </div>
+        </section>
+
+
+
+        <!--================================================= Best Of Electronics section over =================================================-->
+
+
+
+        <!--================================================= Beauty,Toys & More section start =================================================-->
+
+        <section class="section-2">
+
+            <div class="heading">
+                <h1>Beauty, Food, Toys & more </h1>
+                <button data-section="section2" class="navigate-btn fas fa-arrow-alt-circle-right" id="btn"></button>
+            </div>
+            <div class="buttoncontainer1">
+                <button  id="leftbtn2" class="demobtn1 fa-solid fa-angle-left"></button>
+            </div>
+            <div class="swiper product-slider2">
+
+                <div class="swiper-wrapper" id="tolast2">
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#" id="link"><img src="images/E1.jpg" alt=""></a>
+                        </div>
+                        <div class="content">
+                            <p>USB Gadgets</p>
+                            <h4>From &#8377;179</h4>
+                        </div>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e2.jpg" alt=""></a>
+                        </div>
+                        <p>Printers</p>
+                        <h4>From &#8377;3999</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e3.jpg" alt=""></a>
+                        </div>
+                        <p>Monitors</p>
+                        <h4>From &#8377;7950</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e4.jpg" alt=""></a>
+                        </div>
+                        <p>Pendrives</p>
+                        <h4>From &#8377;290</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e5.jpg" alt=""></a>
+                        </div>
+                        <p>Wireless Mouse&Keybord</p>
+                        <h4>From &#8377;179</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+
+                </div>
+            </div>
+            <div class="buttoncontainer2">
+                <button  id="rightbtn2" class="demobtn2 fa-solid fa-angle-right"></button>
+            </div>
+
+        </section>
+
+        <!--================================================= Beauty,Toys & More section over =================================================-->
+
+
+
+        <!--============================================ sports,healthcare & More section start =================================================-->
+
+        <section class="section-2">
+
+            <div class="heading">
+                <h1>Sports, Healthcare & more</h1>
+                <button data-section="section3" class="navigate-btn fas fa-arrow-alt-circle-right" id="btn"></button>
+            </div>
+            <div class="buttoncontainer1">
+                <button  id="leftbtn3" class="demobtn1 fa-solid fa-angle-left"></button>
+            </div>
+            <div class="swiper product-slider2" >
+
+                <div class="swiper-wrapper" id="tolast3">
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#" id="link"><img src="images/E1.jpg" alt=""></a>
+                        </div>
+                        <div class="content">
+                            <p>USB Gadgets</p>
+                            <h4>From &#8377;179</h4>
+                        </div>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e2.jpg" alt=""></a>
+                        </div>
+                        <p>Printers</p>
+                        <h4>From &#8377;3999</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e3.jpg" alt=""></a>
+                        </div>
+                        <p>Monitors</p>
+                        <h4>From &#8377;7950</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e4.jpg" alt=""></a>
+                        </div>
+                        <p>Pendrives</p>
+                        <h4>From &#8377;290</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e5.jpg" alt=""></a>
+                        </div>
+                        <p>Wireless Mouse&Keybord</p>
+                        <h4>From &#8377;179</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+                    <div class="box swiper-slide">
+                        <div class="image">
+                            <a href="#"><img src="images/e6.jpg" alt=""></a>
+                        </div>
+                        <p>Projector</p>
+                        <h4>From &#8377;6990</h4>
+                    </div>
+
+                </div>
+            </div>
+            <div class="buttoncontainer2">
+                <button  id="rightbtn3" class="demobtn2 fa-solid fa-angle-right"></button>
+            </div>
+
+        </section>
+
+        <!--============================================ sports,healthcare & More section over =================================================-->
+
+
+    </main>
+
+    <!--======================================================== main over ===============================================================-->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/index.js"></script>
+</body>
+
+
+</html>
